@@ -22,7 +22,7 @@ struct Entry: View {
         }.task {
             try? await Task.sleep(for: .milliseconds(700))
             if reduced { splash = false } else { withAnimation(.easeOut(duration: 0.24)) { splash = false } }
-        }.alert("AzureStrum", isPresented: Binding(get: { studio.failure != nil }, set: { if !$0 { studio.failure = nil } })) {
+        }.alert("Azure Strum", isPresented: Binding(get: { studio.failure != nil }, set: { if !$0 { studio.failure = nil } })) {
             Button("OK", role: .cancel) { studio.failure = nil }
         } message: { Text(studio.failure ?? "") }
     }
@@ -37,7 +37,7 @@ struct SignalSplash: View {
                     .frame(width: 13,height: motion && !reduced ? Double([38,70,110,58,34][i]) : Double([70,42,78,100,53][i]))
                 }
             }.frame(height: 120).accessibilityHidden(true)
-            Text("AzureStrum").font(.largeTitle.weight(.heavy))
+            Text("Azure Strum").font(.largeTitle.weight(.heavy))
             Text("MAKE TIME YOUR INSTRUMENT").font(.caption.monospaced()).tracking(2)
         }.foregroundStyle(Palette.cream).frame(maxWidth: .infinity,maxHeight: .infinity)
             .background(Palette.cobalt.ignoresSafeArea())

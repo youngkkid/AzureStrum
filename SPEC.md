@@ -1,5 +1,5 @@
 # AzureStrum — individual specification
-Target: musicians developing their strumming and rhythmic accuracy offline. Bundle: com.cobaltcricket.azurestrum; iOS 18.0+. User creates a rhythm pattern, starts practice, taps against a real audible beat, finishes, records notes, reviews measurable results and repeats. No account, network, external permissions, or subscription.
+Target: musicians developing their strumming and rhythmic accuracy offline. Bundle: com.cobaltcricket.azurestrum; iOS 18.0+. User creates a rhythm pattern, starts practice, taps against a real audible beat, finishes, records notes, reviews measurable results and repeats. No account, tracking or external permissions, or subscription.
 
 ## Screens and navigation
 Root is a cobalt stage/score-card dashboard. Four bottom custom rail destinations: Stage, Patterns, Journal, Progress. Settings via gear from Stage. Pattern editor and drill details push from library, live practice pushes from Stage or detail. Session detail/edit pushes from Journal. Settings, achievements, practice stage, library, pattern editor, pattern detail, journal, session detail provide >6 functional screens.
@@ -28,4 +28,7 @@ Signal/music editorial design; cobalt #183CCF, ink #142354, cream #F9F4E8, coral
 - Verify settings toggles and default tempo/meter persisted and applied.
 - Achievement unlock on real threshold; status persists after delete/relaunch.
 - Verify stage, pattern/detail/editor, practice, journal/detail, Progress, Settings on compact screen and larger with keyboard. Use actual simulator/runtime labels; iOS 18 runtime if installed.
-- Unit test timing examples, validation/meter resizing, storage/achievement rules. UI test end-to-end pattern creation, practice, history/relaunch; independent QA tests compact and XR-size/release. 
+- Unit test timing examples, validation/meter resizing, storage/achievement rules. UI test end-to-end pattern creation, practice, history/relaunch; independent QA tests compact and XR-size/release.
+
+## Privacy policy
+Settings opens an in-app WKWebView at https://youngkkid.github.io/ios-app-privacy-policies/azure-strum/ only after an explicit selection. Read offline opens the byte-identical bundled policy without a network request. Failed navigation falls back to the local policy and allows retry. Website storage is nonpersistent, content JavaScript disabled, and only explicit HTTPS link taps may open the system browser. Core app records stay local; no account or tracking.
